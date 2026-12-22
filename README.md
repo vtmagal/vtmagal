@@ -10,10 +10,11 @@ Sou técnico em informática e graduando em Ciência da Computação na Estácio
 - **Ferramentas e metodologias:** Git/GitHub, Scrum
 
 ## 💼 O que busco
-Uma oportunidade de estágio ou posição inicial em TI, suporte ou desenvolvimento, com disponibilidade de manhã e à tarde e início imediato. Aceito presencial, híbrido ou remoto em Niterói, Centro do Rio de Janeiro e São Gonçalo; fora dessas regiões, remoto.
+Uma oportunidade de estágio ou posição inicial em TI, suporte ou desenvolvimento, com disponibilidade para o turno da manhã/tarde ou trabalho remoto.
 
 ## 📌 Projetos em destaque
-- **di-sweet-slice-studio** — e-commerce de loja de bolos em TypeScript/React, com Supabase e pagamentos via Asaas (projeto principal)
+- **di-sweet-slice-studio** — e-commerce de loja de bolos em TypeScript/React, com Supabase e pagamentos via Mercado Pago (projeto principal)
+- **[Forja](https://github.com/victormagalhaes3605/Forja)** — dashboard de treino e nutrição em TypeScript/React com Supabase, metas de macros, progressão de carga (1RM) e importação de dados via Gemini — [site](https://forja-olive.vercel.app)
 - **loja-virtual-php** — loja virtual desenvolvida em PHP
 - **programacaoC** — exercícios e estudos de programação em C da faculdade
 - **curso_java** — estudos e projetos do curso Java Completo
