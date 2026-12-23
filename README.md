@@ -14,7 +14,7 @@ Uma oportunidade de estágio ou posição inicial em TI, suporte ou desenvolvime
 
 ## 📌 Projetos em destaque
 - **di-sweet-slice-studio** — e-commerce de loja de bolos em TypeScript/React, com Supabase e pagamentos via Mercado Pago (projeto principal)
-- **[Forja](https://github.com/victormagalhaes3605/Forja)** — dashboard de treino e nutrição em TypeScript/React com Supabase, metas de macros, progressão de carga (1RM) e importação de dados via Gemini — [site](https://forja-olive.vercel.app)
+- **[Forja](https://github.com/vtmagal/Forja)** — dashboard de treino e nutrição em TypeScript/React com Supabase, metas de macros, progressão de carga (1RM) e importação de dados via Gemini — [site](https://forja-olive.vercel.app)
 - **loja-virtual-php** — loja virtual desenvolvida em PHP
 - **programacaoC** — exercícios e estudos de programação em C da faculdade
 - **curso_java** — estudos e projetos do curso Java Completo
